@@ -1,4 +1,4 @@
-The G-code screen uses text-entry functions which are only available in recent versions of the touchscreen core firmware.
+The G-code screen uses text-entry functions which are only available in recent versions of the touchscreen GUI/OS firmware (also refered to as the touchscreen's core firmware).
 
 This document will guide you through the update process (which is quite similar to the regular flashing process).
 
