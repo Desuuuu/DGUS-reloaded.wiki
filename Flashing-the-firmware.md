@@ -25,4 +25,4 @@ This process will require a micro SD card with a capacity under 8GB (larger micr
 7. When the procedure ends, you will be back on the page with a blue background. There will be an **END** message at the top and you'll be presented with a summary of what was flashed.
 8. At this point, you can turn your printer back off, remove the micro SD card from the touchscreen and reassemble your printer if you had to disassemble it previously.
 
-That's it, you're now done with flashing your touchscreen.
+You're now done with flashing your touchscreen's firmware.
