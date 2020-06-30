@@ -19,7 +19,7 @@ Please only flash these files if you're running an older version and you want to
 ## Preparing the micro SD
 
 1. Start by formatting your micro SD card. Select **FAT32** for the file system and **4096 bytes** sector size (these parameters are strictly required for the procedure to work).
-2. Copy the `DWIN_SET` folder from the archive you previously downloaded (which also contains the two extra `.BIN` files) to the root of your micro SD card.
+2. Copy the `DWIN_SET` folder from the archive you previously downloaded (which now contains the two extra `.BIN` files) to the root of your micro SD card.
 3. Unmount and unplug your micro SD card.
 
 ## Flashing the touchscreen
