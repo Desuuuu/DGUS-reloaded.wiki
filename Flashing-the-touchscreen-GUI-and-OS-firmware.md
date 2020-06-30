@@ -1,6 +1,6 @@
 The G-code screen uses text-entry functions which are only available in recent versions of the touchscreen GUI/OS firmware (also refered to as the touchscreen's core firmware).
 
-This document will guide you through the update process (which is quite similar to the regular flashing process).
+This document will guide you through the update process (which is almost similar to the regular flashing process).
 
 ## Disclaimer
 
@@ -12,14 +12,15 @@ Please only flash these files if you're running an older version and you want to
 
 ## Prerequisites
 
-1. Download the two `.BIN` files available [here](https://github.com/Desuuuu/DGUS-reloaded/blob/master/extras/core_firmware).
+1. Download the `DWIN_SET.tar.gz` archive from the [latest release](https://github.com/Desuuuu/Marlin-DGUS-reloaded/releases).
+2. Extract the content of the archive. You should now have a folder called `DWIN_SET`, which we'll use later.
+3. Download the two `.BIN` files available [here](https://github.com/Desuuuu/DGUS-reloaded/blob/master/extras/core_firmware) and place them inside the `DWIN_SET` folder.
 
 ## Preparing the micro SD
 
 1. Start by formatting your micro SD card. Select **FAT32** for the file system and **4096 bytes** sector size (these parameters are strictly required for the procedure to work).
-2. Create a folder named `DWIN_SET` at the root of your micro SD card.
-3. Place the two `.BIN` files inside the folder you just created.
-4. Unmount and unplug your micro SD card.
+2. Copy the `DWIN_SET` folder from the archive you previously downloaded (which also contains the two extra `.BIN` files) to the root of your micro SD card.
+3. Unmount and unplug your micro SD card.
 
 ## Flashing the touchscreen
 
