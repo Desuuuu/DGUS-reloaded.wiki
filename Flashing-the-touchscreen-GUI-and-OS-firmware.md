@@ -33,4 +33,4 @@ Please only flash these files if you're running an older version and you want to
 7. When the procedure ends, you will be back on the page with a blue background. There will be an **END** message at the top and you'll be presented with a summary of what was flashed.
 8. At this point, you can turn your printer back off, remove the micro SD card from the touchscreen and reassemble your printer if you had to disassemble it previously.
 
-Your touchscreen's core firmware is now up-to-date. You might need to re-flash the screen firmware for the new feature to be available.
+Your touchscreen's core firmware is now up-to-date.
