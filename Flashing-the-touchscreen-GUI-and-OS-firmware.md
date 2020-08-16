@@ -12,7 +12,7 @@ Please only flash these files if you're running an older version and you want to
 
 ## Prerequisites
 
-1. Download the `DWIN_SET.tar.gz` archive from the [latest release](https://github.com/Desuuuu/Marlin-DGUS-reloaded/releases).
+1. Download the `DWIN_SET.tar.gz` archive from the [latest release](https://github.com/Desuuuu/DGUS-reloaded/releases).
 2. Extract the content of the archive. You should now have a folder called `DWIN_SET`, which we'll use later.
 3. Download the two `.BIN` files available [here](https://github.com/Desuuuu/DGUS-reloaded/blob/master/extras/core_firmware) and place them inside the `DWIN_SET` folder.
 
