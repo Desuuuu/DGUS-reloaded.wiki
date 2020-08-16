@@ -4,7 +4,7 @@ This process will require a micro SD card with a capacity under 8GB (larger micr
 
 ## Prerequisites
 
-1. Download the `DWIN_SET.tar.gz` archive from the [latest release](https://github.com/Desuuuu/Marlin-DGUS-reloaded/releases).
+1. Download the `DWIN_SET.tar.gz` archive from the [latest release](https://github.com/Desuuuu/DGUS-reloaded/releases).
 2. Extract the content of the archive. You should now have a folder called `DWIN_SET`, which we'll use later.
 3. *Optional* - If you are coming from a different firmware, it is recommended to replace the `T5UID1.CFG` file in the `DWIN_SET` folder with the one available [here](https://github.com/Desuuuu/DGUS-reloaded/blob/master/extras/flash_reset).
 
