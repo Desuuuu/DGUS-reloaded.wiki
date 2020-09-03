@@ -14,6 +14,8 @@ This process will require a micro SD card with a capacity under 8GB (larger micr
 2. Copy the `DWIN_SET` folder from the archive you previously downloaded to the root of your micro SD card.
 3. Unmount and unplug your micro SD card.
 
+⚠️ **You must use the `DWIN_SET` folder from the release archive, not the repository** ⚠️
+
 ## Flashing the touchscreen
 
 1. Turn off and unplug your printer (both power and USB).
